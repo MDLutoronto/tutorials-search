@@ -2341,15 +2341,15 @@
   series: MDL Workshops
   type: Video
 - id: 243
-  title: "Workshop Recording: Introduction to Using MAXQDA & AI for Qualitative Data Analysis: Part 3 (Feb. 26, 2026)"
-  url: https://mdlutoronto.github.io/workshop-intro-maxqda-qualitative-part3-feb-26-2026/
+  title: "Workshop Recording: Using MAXQDA & AI for Qualitative Data Analysis (Oct. 21, 2026)"
+  url: https://mdlutoronto.github.io/workshop-maxqda-and-ai-qualitative-oct-21-2026/
   description: |
     This page provides a video recording of a MAXQDA workshop. Learn about using AI in qualitative research and some of MAXQDA’s AI tools.
   technique:
     - Qualitative Data Analysis
   tool:
     - MAXQDA
-  date: "2025-04-04"
+  date: "2026-11-27"
   series: MDL Workshops
   type: Video
 - id: 244
