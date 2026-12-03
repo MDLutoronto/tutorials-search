@@ -1182,10 +1182,10 @@
   series: MDL Tutorials
   type: Tutorial
 - id: 107
-  title: Getting Started with the Web of Science PostgreSQL Database
+  title: Getting Started with the Web of Science Raw Data (XML) and PostgreSQL Database
   url: https://mdlutoronto.github.io/wos-postgresql-database-getting-started/
   description: |
-    This tutorial will help you get up and running querying the Web of Science PostgreSQL database. It will cover accessing the high performance computing environment, querying the database via SQL statements and from within a python script, and downloading the results of the query.
+    This tutorial will help you get up and running querying the Web of Science Raw Data (XML) and PostgreSQL database. It will cover accessing the high performance computing environment, querying the database via SQL statements and from within a python script, and downloading the results of the query.
 
     You will need a Compute Canada account with the proper credentials to access this database. If you haven’t done so already, you should first follow the [instructions to get your account set up](https://mdlutoronto.github.io/postgresql-databases-access/).
 
