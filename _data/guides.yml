@@ -2365,3 +2365,15 @@
   date: "2026-11-03"
   series: MDL Workshops
   type: Video
+- id: 245
+  title: ProQuest TDM Studio Guide - Token Literacy
+  url: https://mdlutoronto.github.io/proquest-tdm-studio-token-literacy/
+  description: 
+    This guide provides practical tips to help you get started with LLMs in TDM Studio, including how to select the appropriate tool and how to manage token usage.
+  technique:
+    - Text and Data Mining
+  tool:
+    - ProQuest TDM Studio
+  date: "2026-12-23"
+  series: MDL Tutorials
+  type: Guide
